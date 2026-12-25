@@ -1,5 +1,7 @@
 # ERC-8004 Agent Registration Validator (Apify)
 
+Product page: https://xsi-hq.github.io/paid-apify-catalog/erc8004-agent-registration-validator/
+
 GitHub Action that runs the public Apify Actor [xsi/erc8004-agent-registration-validator](https://apify.com/xsi/erc8004-agent-registration-validator) and writes the dataset rows to results.json.
 
 The Actor is paid per event on Apify and is billed to the Apify account whose token you provide. No Base USDC wallet is needed.
