@@ -1,0 +1,19 @@
+name: Run ERC-8004 Agent Registration Validator
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: result
+        uses: xsi-hq/erc8004-agent-registration-validator-action@v1
+        with:
+          apify-token: ${{ secrets.APIFY_TOKEN }}
+          domains: |
+            example.com
+      - uses: actions/upload-artifact@v4
+        with:
+          name: erc8004
+          path: erc8004
